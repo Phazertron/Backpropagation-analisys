@@ -1,7 +1,7 @@
-# Neural Network Experiments – Fondamenti di IA
+# Neural Network Experiments – Artificial Intelligence fundamentals
 
 A from-scratch implementation of feedforward neural networks in pure NumPy,
-built as part of the *Artificial Intelligence fondamentals* course at the
+built as part of the *Artificial Intelligence fundamentals* course at the
 Università degli Studi di Parma.
 
 The project systematically sweeps network architectures, activation functions,
