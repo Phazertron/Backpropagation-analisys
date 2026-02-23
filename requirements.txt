@@ -1,0 +1,6 @@
+numpy>=1.24
+torchvision>=0.15
+torch>=2.0          # pulled in by torchvision; CPU-only wheel is fine
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.13

@@ -1,0 +1,43 @@
+# Virtual environment
+.venv/
+
+# Downloaded datasets (large binary files – regenerate with torchvision)
+data/
+
+# Experiment outputs (machine-generated, not part of source)
+results/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Generated plots
+*.png
+
+# Log files
+*.log
+
+# Environment variable files
+.env
+.env.*
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
